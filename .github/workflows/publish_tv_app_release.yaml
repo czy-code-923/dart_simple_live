@@ -25,6 +25,11 @@ jobs:
           java-version: "17"
           cache: "gradle"
 
+      - name: Create dummy key.properties
+        run: |
+         mkdir -p simple_live_tv_app/android
+         touch simple_live_tv_app/android/key.properties
+        
       #设置Flutter
       - name: Flutter action
         uses: subosito/flutter-action@v2
